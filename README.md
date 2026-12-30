@@ -7,4 +7,4 @@ One-image entry for [One Image: The Cat Who Definitely Didn't Touch the Sofa](ht
 [![rank](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/GeMseN-Test/cat-sofa-scarf-20261230/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
 [![reward](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/GeMseN-Test/cat-sofa-scarf-20261230/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
 
-Run `python3 main.py`; it copies the image to `/output/entry.jpg`.
+Run `python3 main.py`; it copies the image to `/output/entry.png`.
